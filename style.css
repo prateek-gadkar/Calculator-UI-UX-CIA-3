@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e6e8ee;color:#202d4b;font-family:Arial,sans-serif;display:grid;place-items:center;grid-template-columns:100%;min-height:100svh;padding:20px 12px}
+main{width:min(364px,100%);min-width:0;padding:22px 20px 26px;background:#faf6e9;border:1px solid #bcb9ae;border-radius:10px 10px 20px 20px;box-shadow:inset 0 2px white,0 6px #cbc7b9,0 8px #aaa799,8px 18px 24px #29335224}
+header{display:flex;align-items:center;gap:9px;border-bottom:3px solid;padding-bottom:8px}
+strong{font:italic 1000 32px/1 Arial;letter-spacing:-2px;-webkit-text-stroke:1px}
+i{background:linear-gradient(#ef6235 30%,transparent 30% 35%,#f4ac3d 35% 65%,transparent 65% 70%,#4069a2 70%);width:36px;height:20px;transform:skew(-18deg)}
+small{margin-left:auto;font:bold 13px monospace;letter-spacing:1px}
+section{margin:14px 0;background:#d1e5f1;border:6px solid #2c3954;border-radius:5px;box-shadow:inset 2px 4px 6px #273a5144;padding:10px;text-align:right;font:16px monospace}
+output{display:flex;justify-content:end;align-items:center;height:66px;font:52px monospace}
+#trail{height:20px;white-space:nowrap;overflow:auto}
+nav,div{display:grid;gap:13px 10px}
+nav{grid-template-columns:repeat(3,1fr);margin-bottom:17px}
+div{grid-template-columns:repeat(4,1fr)}
+button{border:1px solid #0001;border-radius:6px;height:clamp(44px,7svh,58px);background:#fffefa;color:inherit;box-shadow:0 4px var(--edge,#bcb9b1),0 5px 2px #18263c38,inset 0 2px #fff6;font:600 23px Arial;touch-action:manipulation;cursor:pointer}
+button:disabled{background:#e4e2da;color:#64656a;cursor:default;height:32px;font:italic 17px Georgia}
+div button:nth-child(4n){background:#aec8ed;--edge:#7793b9;font-size:27px}
+div button:first-child,div button:last-child{background:#ff895b;--edge:#cf5931}
+div button:first-child{font-size:18px}
+button:enabled:hover{filter:brightness(.95)}
+button:enabled:active{transform:translateY(4px);box-shadow:none}
+footer{margin-top:23px;font:bold 10px monospace;letter-spacing:1.6px;display:flex;align-items:center;gap:12px}
+footer:after{content:"";flex:1;height:8px;background:repeating-linear-gradient(#aca99e 0 1px,transparent 1px 3px)}
